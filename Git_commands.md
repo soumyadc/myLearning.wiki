@@ -2,11 +2,11 @@
 
 #### Normal Info commands
 
-    git@10.154.19.219:Firewall/Firewall.git - This is our original project link
+    git@myserver:soumyadc/myproject.git - This is our original project link
 
 #### To clone branch on local machine (Currently userconntrack is main branch)
 
-    git clone http://10.154.19.219/Firewall/Firewall.git --branch branch_name
+    git clone http://myserver:soumyadc/myproject.git --branch branch_name
 
 #### Other importent commands
     git checkout -b <branchname> - Create a new branch and switch to it
