@@ -24,6 +24,8 @@
     git diff origin/branchname  - Gives you diff between local working repository and main branch
     git diff origin/branchname~3    - Gives you diff between local repository and 3rd most recent commit
 
+    git show <commit id>     - Give the detail of a particular commit by commit id
+
 #### Using VIM DIFF for git diff output
 
     git difftool <option>
