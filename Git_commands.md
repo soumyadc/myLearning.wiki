@@ -23,12 +23,11 @@
 ### Branch
     git branch - displays the current branches in local repo
     git checkout <branch name>  - switch to a branch
-    git merge <src branch>  - merge the changes from <src branch> to local/current branch
     git branch -d <target branch> - delete the <target branch>
 
 ### Merging
+    git merge <src branch>  - merge the changes from <src branch> to local/current branch
     git cherry-pick <commit-hash> - pick a single commit and merge it to current branch
-
 
 #### DIFF Commands
     git diff –cached
