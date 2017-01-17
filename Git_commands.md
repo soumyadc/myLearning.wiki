@@ -7,7 +7,9 @@
 #### To clone branch on local machine (Currently userconntrack is main branch)
 
     git clone http://myserver:soumyadc/myproject.git --branch branch_name   
-OR
+    
+    OR
+    
     git clone http://myserver:soumyadc/myproject.git
     git checkout -b <branch-name> <origin/branch_name>  - create a new branch from origin/branch
 
