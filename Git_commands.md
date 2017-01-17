@@ -26,6 +26,10 @@
     git merge <src branch>  - merge the changes from <src branch> to local/current branch
     git branch -d <target branch> - delete the <target branch>
 
+### Merging
+    git cherry-pick <commit-hash> - pick a single commit and merge it to current branch
+
+
 #### DIFF Commands
     git diff –cached
     git diff HEAD
