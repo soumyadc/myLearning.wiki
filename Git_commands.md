@@ -15,10 +15,21 @@
     git remote –v   - Gives you remote repository path
     git branch  - check the current branch
     git checkout <branchname>   - Switch from one branch to another
+    git add <filename>   - add the file in the staging area
+    git reset <filename> - remove a file from the staging area
+    git checkout -- <filename>  - revert all the changes done in the file. go back to last commited state
+    git rm <filename> - remove a file from local repo and stanged it. it needs to be followed by git commit
+
+### Branch
+    git branch - displays the current branches in local repo
+    git checkout <branch name>  - switch to a branch
+    git merge <src branch>  - merge the changes from <src branch> to local/current branch
+    git branch -d <target branch> - delete the <target branch>
 
 #### DIFF Commands
     git diff –cached
     git diff HEAD
+    git diff --staged  - show the diff in the staged files
     git diff <source branch> <target branch> - To get diff between two branches
     git diff <commit Id1> <commit Id2>  - diff based on commit id’s
     git diff origin/branchname  - Gives you diff between local working repository and main branch
