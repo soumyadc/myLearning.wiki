@@ -24,6 +24,7 @@
     git branch - displays the current branches in local repo
     git checkout <branch name>  - switch to a branch
     git branch -d <target branch> - delete the <target branch>
+    git remote add -t $BRANCH -f origin $REMOTE_REPO  - add a remote branch from a remote repo
 
 ### Merging
     git merge <src branch>  - merge the changes from <src branch> to local/current branch
