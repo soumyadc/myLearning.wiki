@@ -6,7 +6,10 @@
 
 #### To clone branch on local machine (Currently userconntrack is main branch)
 
-    git clone http://myserver:soumyadc/myproject.git --branch branch_name
+    git clone http://myserver:soumyadc/myproject.git --branch branch_name   
+OR
+    git clone http://myserver:soumyadc/myproject.git
+    git checkout -b <branch-name> <origin/branch_name>  - create a new branch from origin/branch
 
 #### Other importent commands
     git checkout -b <branchname> - Create a new branch and switch to it
@@ -26,6 +29,8 @@
     git checkout <branch name>  - switch to a branch
     git branch -d <target branch> - delete the <target branch>
     git remote add -t $BRANCH -f origin $REMOTE_REPO  - add a remote branch from a remote repo
+    git checkout -b <branch-name> <origin/branch_name>  - create a new branch from origin/branch
+    git branch <branch-name> <origin/branch-name>
     git clone $REPO_URL --branch $BRANCH    - clone a branch from repo
 
 ### Merging
