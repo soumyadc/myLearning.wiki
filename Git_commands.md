@@ -38,6 +38,16 @@
 ### Merging
     git merge <src branch>  - merge the changes from <src branch> to local/current branch
     git cherry-pick <commit-hash> - pick a single commit and merge it to current branch
+ 
+    git rebase master <branch>  - rebase the branch from latest master
+                     A---B---C topic
+                    /
+               D---E---F---G master
+    after rebase the branch topic become -
+                             A'--B'--C' topic
+                            /
+               D---E---F---G master
+
 
 #### DIFF Commands
     git diff –cached
