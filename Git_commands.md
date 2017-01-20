@@ -88,7 +88,8 @@ Pushing code to original branch
 
 # Some use cases
 
-## Support you have one repository repo1. You have created another repository repo2. And you want to move changes from repo1/master to repo2/master.
+## Moving changes from one repo to another repo
+Support you have one repository repo1. You have created another repository repo2. And you want to move changes from repo1/master to repo2/master.
 
     cd repo2
     git checkout -b merging-branch master
