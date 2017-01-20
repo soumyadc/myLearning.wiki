@@ -85,3 +85,18 @@ Pushing code to original branch
 
     git fetch       - Gives you information if any changes happened in main branch by some other user
     git pull        - Get those changes and sync up your local directory with main branch
+
+# Some use cases
+
+## Support you have one repository repo1. You have created another repository repo2. And you want to move changes from repo1/master to repo2/master.
+
+    cd repo2
+    git checkout -b merging-branch master
+    git remote add repo1 **url-of-repo1**
+    git fetch repo1
+    git merge repo1/master
+    <resolve the conflicts and commit>
+    git push origin merging-branch 
+    git remote rm repo1
+
+
